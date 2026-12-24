@@ -1,6 +1,6 @@
 # Messanger-with-opened-source-code
 
-P.S. WARNING: The code you're about to see might TRAUMATIZE you, especially if you're a senior engineer.
+**P.S. WARNING: The code you're about to see might TRAUMATIZE you, especially if you're a senior engineer.**
 
 Proceed with caution. (Or check out my other repositories if you value your sanity.)
 
